@@ -1,0 +1,199 @@
+/* ============================================================
+   KIT4 SHOES — ANIMATIONS
+   ============================================================ */
+
+/* AOS Custom Overrides */
+[data-aos] { pointer-events: none; }
+[data-aos].aos-animate { pointer-events: auto; }
+
+/* Fade Up */
+[data-aos="fade-up"] {
+  transform: translateY(40px);
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos="fade-up"].aos-animate {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Zoom In */
+[data-aos="zoom-in"] {
+  transform: scale(0.9);
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos="zoom-in"].aos-animate {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Fade Right */
+[data-aos="fade-right"] {
+  transform: translateX(-50px);
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos="fade-right"].aos-animate {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Fade Left */
+[data-aos="fade-left"] {
+  transform: translateX(50px);
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos="fade-left"].aos-animate {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Fade Down */
+[data-aos="fade-down"] {
+  transform: translateY(-30px);
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos="fade-down"].aos-animate {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* ---- Page Transition ---- */
+body { animation: pageFadeIn 0.5s ease forwards; }
+@keyframes pageFadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---- Hover Lift ---- */
+.hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.hover-lift:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,0.12); }
+
+/* ---- Gold Shimmer ---- */
+@keyframes goldShimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+.gold-shimmer {
+  background: linear-gradient(90deg, var(--gold) 0%, #f0d060 40%, var(--gold) 80%, #c09020 100%);
+  background-size: 200% auto;
+  animation: goldShimmer 3s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---- Pulse ---- */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.pulse { animation: pulse 2s ease-in-out infinite; }
+
+/* ---- Float ---- */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+.float-anim { animation: float 4s ease-in-out infinite; }
+
+/* ---- Spin Slow ---- */
+@keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.spin-slow { animation: spinSlow 20s linear infinite; }
+
+/* ---- Slide In Left ---- */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ---- Slide In Right ---- */
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ---- Scale In ---- */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ---- Button Press ---- */
+.btn:active { transform: scale(0.97); }
+
+/* ---- Card Hover Shadow ---- */
+.product-card, .cat-card, .why-card, .testi-card {
+  will-change: transform;
+}
+
+/* ---- Skeleton loading placeholder ---- */
+@keyframes skeletonPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+/* ---- Nav Link Underline Animate ---- */
+.nav-link { position: relative; }
+
+/* ---- Gold Border Glow ---- */
+@keyframes borderGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(212,175,55,0.3); }
+  50% { box-shadow: 0 0 20px rgba(212,175,55,0.6); }
+}
+
+/* ---- Announcement Pause on Hover ---- */
+.announcement-bar:hover .announcement-track { animation-play-state: paused; }
+
+/* ---- Scroll Indicator ---- */
+@keyframes scrollDown {
+  0% { opacity: 0; transform: translateY(-8px); }
+  50% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(8px); }
+}
+
+/* ---- Counter Number Pop ---- */
+@keyframes counterPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+.stat-num.counting { animation: counterPop 0.3s ease; }
+
+/* ---- Badge Bounce ---- */
+@keyframes badgeBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.nav-badge { animation: badgeBounce 2s ease-in-out infinite; }
+
+/* ---- Section Divider Shine ---- */
+.section-header .section-tag::before,
+.section-header .section-tag::after {
+  display: none;
+}
+
+/* ---- Image Zoom on Hover (already in style.css, enhanced) ---- */
+.prod-img-wrap { cursor: pointer; }
+
+/* ---- Form Input Focus Animation ---- */
+.pf-group input, .pf-group textarea, .pf-group select {
+  transition: border-color 0.3s ease;
+}
+.pf-group input:focus, .pf-group textarea:focus, .pf-group select:focus {
+  border-color: rgba(212,175,55,0.4);
+}
+
+/* ---- Loader spin variant ---- */
+@keyframes loaderSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---- Stagger children ---- */
+.stagger-children > *:nth-child(1) { animation-delay: 0.1s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.2s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.3s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.4s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.5s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.6s; }
+.stagger-children > *:nth-child(7) { animation-delay: 0.7s; }
+.stagger-children > *:nth-child(8) { animation-delay: 0.8s; }
