@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop premium ladies footwear in Pakistan including heels, sandals, flats, sneakers, boots, khussa, bridal and party shoes. Nationwide delivery, Cash on Delivery, Easy Exchange." />
+  <meta name="keywords" content="Women's Shoes Pakistan, Ladies Shoes, Heels Pakistan, Khussa Pakistan, Bridal Shoes Pakistan, Fashion Footwear Pakistan, Luxury Shoes Pakistan" />
+  <meta name="author" content="KIT4" />
+  <meta property="og:title" content="KIT4 | Luxury Women's Shoes Online in Pakistan" />
+  <meta property="og:description" content="Premium women's footwear crafted for every occasion." />
+  <meta property="og:type" content="website" />
+  <title>KIT4 | Luxury Women's Shoes Online in Pakistan</title>
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader" class="loader-wrapper">
+  <div class="loader-content">
+    <div class="loader-logo">
+      <span>K</span><span>I</span><span>T</span><span>4</span>
+    </div>
+    <div class="loader-tagline">Luxury Women's Footwear</div>
+    <div class="shoe-loader">
+      <svg class="shoe-svg" viewBox="0 0 140 70" xmlns="http://www.w3.org/2000/svg">
+        <path class="shoe-body" d="M15,52 Q18,30 50,24 Q75,18 95,26 Q115,34 122,46 Q126,52 120,56 Q112,60 90,60 L28,60 Q16,60 15,52 Z" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="shoe-heel" d="M15,52 Q11,58 15,62 Q20,65 28,60" fill="none" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="shoe-strap" d="M48,24 Q52,14 62,11 Q72,8 80,14" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+        <path class="shoe-detail" d="M65,23 Q80,20 95,26" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-dasharray="3,3" stroke-linecap="round"/>
+        <circle class="shoe-dot1" cx="85" cy="14" r="2.5" fill="#D4AF37"/>
+        <circle class="shoe-dot2" cx="92" cy="12" r="1.5" fill="#D4AF37" opacity="0.6"/>
+      </svg>
+    </div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+    <div class="loader-percent">0%</div>
+  </div>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ===== QUICK VIEW MODAL ===== -->
+<div class="modal-overlay" id="quickViewModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="modal-img-wrap"><div class="modal-img p-img-1" id="modalImg"></div></div>
+    <div class="modal-info">
+      <h3 id="modalName">Product Name</h3>
+      <div class="modal-rating" id="modalRating">★★★★★</div>
+      <div class="modal-price" id="modalPrice">Rs. 0</div>
+      <div class="modal-sizes">
+        <span class="size-label">Size:</span>
+        <div class="size-btns">
+          <button class="size-btn">36</button><button class="size-btn">37</button>
+          <button class="size-btn active">38</button><button class="size-btn">39</button>
+          <button class="size-btn">40</button>
+        </div>
+      </div>
+      <button class="btn btn-gold modal-cart-btn ripple"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ANNOUNCEMENT BAR ===== -->
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <span><i class="fas fa-truck"></i> Free Delivery Above Rs. 5,000</span>
+    <span><i class="fas fa-exchange-alt"></i> Easy 7-Day Exchange</span>
+    <span><i class="fas fa-shield-alt"></i> Secure Checkout</span>
+    <span><i class="fas fa-map-marker-alt"></i> Nationwide Delivery</span>
+    <span><i class="fas fa-clock"></i> Delivery in 2–5 Working Days</span>
+    <span><i class="fas fa-truck"></i> Free Delivery Above Rs. 5,000</span>
+    <span><i class="fas fa-exchange-alt"></i> Easy 7-Day Exchange</span>
+    <span><i class="fas fa-shield-alt"></i> Secure Checkout</span>
+    <span><i class="fas fa-map-marker-alt"></i> Nationwide Delivery</span>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-main">KIT<span class="logo-four">4</span></span>
+      <span class="logo-sub">SHOES</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#shop" class="nav-link">Shop</a></li>
+      <li><a href="#collections" class="nav-link">Collections</a></li>
+      <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+      <li><a href="#best-sellers" class="nav-link">Best Sellers</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+      <button class="nav-icon-btn" id="searchToggle" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="nav-icon-btn" aria-label="Wishlist"><i class="far fa-heart"></i><span class="nav-badge">3</span></button>
+      <button class="nav-icon-btn" aria-label="Account"><i class="far fa-user"></i></button>
+      <button class="nav-icon-btn" id="cartToggle" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="nav-badge">2</span></button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <div class="search-inner">
+      <input type="text" placeholder="Search heels, sandals, khussa..." class="search-input" />
+      <button class="search-submit" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="search-close" id="searchClose" aria-label="Close search"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-overlay"></div>
+  <div class="hero-shapes">
+    <div class="h-shape h-shape-1"></div>
+    <div class="h-shape h-shape-2"></div>
+    <div class="h-shape h-shape-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge" data-aos="fade-down" data-aos-delay="300">✦ New Collection 2026 ✦</div>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="500">
+      Luxury That Begins<br /><em>From Your Feet</em>
+    </h1>
+    <p class="hero-sub" data-aos="fade-up" data-aos-delay="700">
+      Premium Women's Footwear Crafted for Every Occasion.
+    </p>
+    <div class="hero-btns" data-aos="fade-up" data-aos-delay="900">
+      <a href="#shop" class="btn btn-gold ripple">Shop Now <i class="fas fa-arrow-right"></i></a>
+      <a href="#collections" class="btn btn-hero-outline">Explore Collection</a>
+    </div>
+    <div class="hero-stats" data-aos="fade-up" data-aos-delay="1100">
+      <div class="h-stat"><strong>25K+</strong><span>Customers</span></div>
+      <div class="h-stat-div"></div>
+      <div class="h-stat"><strong>700+</strong><span>Designs</span></div>
+      <div class="h-stat-div"></div>
+      <div class="h-stat"><strong>4.9★</strong><span>Rating</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ===== DELIVERY STRIP ===== -->
+<section class="delivery-strip">
+  <div class="container">
+    <div class="delivery-grid">
+      <div class="del-item"><i class="fas fa-truck"></i><span>Free Delivery Above Rs. 5,000</span></div>
+      <div class="del-item"><i class="fas fa-exchange-alt"></i><span>Easy 7-Day Exchange</span></div>
+      <div class="del-item"><i class="fas fa-clock"></i><span>2–5 Working Days</span></div>
+      <div class="del-item"><i class="fas fa-map-marker-alt"></i><span>Nationwide Delivery</span></div>
+      <div class="del-item"><i class="fas fa-lock"></i><span>Secure Checkout</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="categories section-pad" id="shop">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Browse By Style</span>
+      <h2 class="section-title">Shop By Category</h2>
+      <p class="section-desc">Find your perfect style from our curated collections</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="50"><div class="cat-img-wrap"><div class="cat-img cat-heels"></div></div><h3>Heels</h3><span>48 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="100"><div class="cat-img-wrap"><div class="cat-img cat-sandals"></div></div><h3>Sandals</h3><span>62 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="150"><div class="cat-img-wrap"><div class="cat-img cat-sneakers"></div></div><h3>Sneakers</h3><span>35 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="200"><div class="cat-img-wrap"><div class="cat-img cat-flats"></div></div><h3>Flats</h3><span>41 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="250"><div class="cat-img-wrap"><div class="cat-img cat-boots"></div></div><h3>Boots</h3><span>28 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="300"><div class="cat-img-wrap"><div class="cat-img cat-khussa"></div></div><h3>Khussa</h3><span>54 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="350"><div class="cat-img-wrap"><div class="cat-img cat-bridal"></div></div><h3>Bridal Shoes</h3><span>33 Styles</span></div>
+      <div class="cat-card" data-aos="zoom-in" data-aos-delay="400"><div class="cat-img-wrap"><div class="cat-img cat-party"></div></div><h3>Party Wear</h3><span>29 Styles</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEW ARRIVALS / FEATURED PRODUCTS ===== -->
+<section class="products-section section-pad" id="new-arrivals">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Fresh Drops</span>
+      <h2 class="section-title">New Arrivals</h2>
+      <p class="section-desc">Handpicked luxury styles just landed</p>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-1"></div>
+          <div class="prod-badges"><span class="badge badge-new">New</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" title="Quick View" onclick="openQuickView('Luxury Heels','Rs. 6,499','★★★★★',1)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Luxury Heels</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(128)</span></div>
+          <div class="prod-price"><span class="price">Rs. 6,499</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-2"></div>
+          <div class="prod-badges"><span class="badge badge-sale">Sale</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Premium Sandals','Rs. 3,999','★★★★½',2)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Premium Sandals</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(96)</span></div>
+          <div class="prod-price"><span class="price">Rs. 3,999</span><span class="old-price">Rs. 4,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-3"></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Classic Flats','Rs. 2,999','★★★★★',3)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Classic Flats</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(74)</span></div>
+          <div class="prod-price"><span class="price">Rs. 2,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-4"></div>
+          <div class="prod-badges"><span class="badge badge-hot">Hot</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Bridal Khussa','Rs. 8,999','★★★★★',4)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Bridal Khussa</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(211)</span></div>
+          <div class="prod-price"><span class="price">Rs. 8,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="250">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-5"></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Fashion Sneakers','Rs. 5,499','★★★★☆',5)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Fashion Sneakers</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(58)</span></div>
+          <div class="prod-price"><span class="price">Rs. 5,499</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-6"></div>
+          <div class="prod-badges"><span class="badge badge-new">New</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Leather Boots','Rs. 7,999','★★★★★',6)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Leather Boots</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(89)</span></div>
+          <div class="prod-price"><span class="price">Rs. 7,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="350">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-7"></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Party Heels','Rs. 6,999','★★★★½',7)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Party Heels</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(143)</span></div>
+          <div class="prod-price"><span class="price">Rs. 6,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-8"></div>
+          <div class="prod-badges"><span class="badge badge-sale">Sale</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Traditional Khussa','Rs. 4,299','★★★★★',8)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Traditional Khussa</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(167)</span></div>
+          <div class="prod-price"><span class="price">Rs. 4,299</span><span class="old-price">Rs. 5,499</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+    <div class="section-cta" data-aos="fade-up">
+      <a href="#" class="btn btn-black">View All Products <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BEST SELLERS ===== -->
+<section class="products-section section-pad bg-offwhite" id="best-sellers">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Top Picks</span>
+      <h2 class="section-title">Best Sellers</h2>
+      <p class="section-desc">Our most loved styles by Pakistani women</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-4"></div>
+          <div class="prod-badges"><span class="badge badge-best">★ Best Seller</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Bridal Khussa','Rs. 8,999','★★★★★',4)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Bridal Khussa</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(211)</span></div>
+          <div class="prod-price"><span class="price">Rs. 8,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-1"></div>
+          <div class="prod-badges"><span class="badge badge-best">★ Best Seller</span><span class="badge badge-sale">Sale</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Luxury Heels','Rs. 6,499','★★★★★',1)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Luxury Heels</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(128)</span></div>
+          <div class="prod-price"><span class="price">Rs. 6,499</span><span class="old-price">Rs. 7,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-8"></div>
+          <div class="prod-badges"><span class="badge badge-best">★ Best Seller</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Traditional Khussa','Rs. 4,299','★★★★★',8)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Traditional Khussa</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(167)</span></div>
+          <div class="prod-price"><span class="price">Rs. 4,299</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="prod-img-wrap">
+          <div class="prod-img p-img-7"></div>
+          <div class="prod-badges"><span class="badge badge-best">★ Best Seller</span></div>
+          <div class="prod-actions">
+            <button class="pac-btn"><i class="far fa-heart"></i></button>
+            <button class="pac-btn" onclick="openQuickView('Party Heels','Rs. 6,999','★★★★½',7)"><i class="far fa-eye"></i></button>
+            <button class="pac-btn"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+        <div class="prod-info">
+          <h3>Party Heels</h3>
+          <div class="prod-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(143)</span></div>
+          <div class="prod-price"><span class="price">Rs. 6,999</span></div>
+          <button class="btn-cart ripple">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BRAND STORY ===== -->
+<section class="brand-story section-pad" id="about">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-visual" data-aos="fade-right">
+        <div class="story-img-box">
+          <div class="story-img-bg"></div>
+          <div class="story-float-badge"><span>Est.</span><strong>2019</strong><span>Lahore</span></div>
+        </div>
+      </div>
+      <div class="story-text" data-aos="fade-left">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Born from Passion,<br /><em>Crafted with Love</em></h2>
+        <p>KIT4 was born from a simple belief — that every Pakistani woman deserves to walk in luxury. Founded in Lahore, we set out to redefine women's footwear by blending international design sensibilities with the rich craftsmanship traditions of Pakistan.</p>
+        <p>From the intricate embroidery of our khussas to the sleek silhouettes of our heels, every pair is crafted to bring elegance, confidence, and comfort to your everyday life.</p>
+        <div class="story-feats">
+          <div class="story-feat"><i class="fas fa-gem"></i><span>Premium Materials</span></div>
+          <div class="story-feat"><i class="fas fa-hands"></i><span>Handcrafted</span></div>
+          <div class="story-feat"><i class="fas fa-heart"></i><span>Made with Love</span></div>
+          <div class="story-feat"><i class="fas fa-award"></i><span>Quality Assured</span></div>
+        </div>
+        <a href="#" class="btn btn-gold">Discover More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE KIT4 ===== -->
+<section class="why-us section-pad bg-offwhite">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Why KIT4</span>
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-desc">Experience luxury the KIT4 way</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="50"><div class="why-icon"><i class="fas fa-gem"></i></div><h3>Premium Quality</h3><p>Only the finest materials in every pair</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100"><div class="why-icon"><i class="fas fa-shoe-prints"></i></div><h3>Comfortable Fit</h3><p>Ergonomically designed for all-day wear</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="150"><div class="why-icon"><i class="fas fa-hands"></i></div><h3>Handmade Craft</h3><p>Artisan craftsmanship in every stitch</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200"><div class="why-icon"><i class="fas fa-exchange-alt"></i></div><h3>Easy Exchange</h3><p>Hassle-free 7-day exchange policy</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="250"><div class="why-icon"><i class="fas fa-shipping-fast"></i></div><h3>Fast Delivery</h3><p>Delivered in 2–5 working days</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="300"><div class="why-icon"><i class="fas fa-money-bill-wave"></i></div><h3>Cash on Delivery</h3><p>Pay when you receive your order</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="350"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Secure Payments</h3><p>100% safe and encrypted transactions</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="400"><div class="why-icon"><i class="fas fa-fire"></i></div><h3>Latest Fashion</h3><p>New designs every week to keep you trending</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATISTICS ===== -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item" data-aos="zoom-in" data-aos-delay="50">
+        <div class="stat-num"><span class="counter" data-target="25000">0</span>+</div>
+        <div class="stat-lbl">Happy Customers</div>
+      </div>
+      <div class="stat-item" data-aos="zoom-in" data-aos-delay="150">
+        <div class="stat-num"><span class="counter" data-target="700">0</span>+</div>
+        <div class="stat-lbl">Designs Available</div>
+      </div>
+      <div class="stat-item" data-aos="zoom-in" data-aos-delay="250">
+        <div class="stat-num"><span class="counter" data-target="100">0</span>+</div>
+        <div class="stat-lbl">Cities Served</div>
+      </div>
+      <div class="stat-item" data-aos="zoom-in" data-aos-delay="350">
+        <div class="stat-num"><span class="counter" data-target="49" data-decimal="true">0</span></div>
+        <div class="stat-lbl">Customer Rating ★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED COLLECTIONS ===== -->
+<section class="collections-section section-pad" id="collections">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Curated For You</span>
+      <h2 class="section-title">Featured Collections</h2>
+      <p class="section-desc">Three worlds of luxury — pick yours</p>
+    </div>
+    <div class="coll-grid">
+      <div class="coll-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="coll-bg coll-everyday"></div>
+        <div class="coll-overlay"></div>
+        <div class="coll-content">
+          <span class="coll-tag">Everyday Comfort</span>
+          <h3>Everyday Collection</h3>
+          <p>Starting From</p>
+          <strong>Rs. 2,999</strong>
+          <a href="#" class="coll-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="coll-card coll-featured" data-aos="fade-up" data-aos-delay="150">
+        <div class="coll-bg coll-premium"></div>
+        <div class="coll-overlay"></div>
+        <div class="coll-content">
+          <span class="coll-tag">Most Popular</span>
+          <h3>Premium Collection</h3>
+          <p>Starting From</p>
+          <strong>Rs. 5,999</strong>
+          <a href="#" class="coll-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="coll-card" data-aos="fade-up" data-aos-delay="250">
+        <div class="coll-bg coll-bridal"></div>
+        <div class="coll-overlay"></div>
+        <div class="coll-content">
+          <span class="coll-tag">Exclusive Bridal</span>
+          <h3>Bridal Collection</h3>
+          <p>Starting From</p>
+          <strong>Rs. 9,999</strong>
+          <a href="#" class="coll-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials section-pad bg-offwhite" id="reviews">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Love Notes</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-desc">Real women. Real stories. Real luxury.</p>
+    </div>
+    <div class="testi-wrapper" data-aos="fade-up">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"The quality of KIT4 shoes is absolutely breathtaking. I wore the Bridal Khussa on my wedding day and received compliments all night. Truly luxury!"</p>
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-av">AK</div>
+            <div><strong>Ayesha Khan</strong><span>Lahore</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"I've ordered from KIT4 three times and every pair has been perfect. The packaging is gorgeous and delivery was super fast. Highly recommend!"</p>
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-av">FA</div>
+            <div><strong>Fatima Ali</strong><span>Karachi</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"The Party Heels I bought are stunning! Comfortable enough to wear all evening. KIT4 is my go-to brand for every special occasion."</p>
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-av">ZS</div>
+            <div><strong>Zara Sheikh</strong><span>Islamabad</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"Finally a Pakistani brand that delivers international quality! The leather finish and detail in every pair is unmatched. Love KIT4!"</p>
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-av">MM</div>
+            <div><strong>Mahnoor Malik</strong><span>Faisalabad</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"Cash on delivery made shopping so easy. The sandals arrived perfectly packed, exactly as shown. KIT4 is truly a premium brand!"</p>
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-av">HA</div>
+            <div><strong>Hira Ahmed</strong><span>Multan</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-btn" id="testiNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSTAGRAM GALLERY ===== -->
+<section class="insta-section section-pad">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">@kit4shoes</span>
+      <h2 class="section-title">Follow Our Style</h2>
+      <p class="section-desc">Tag #KIT4Shoes on Instagram to be featured</p>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="50"><div class="insta-img ii-1"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="100"><div class="insta-img ii-2"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="150"><div class="insta-img ii-3"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="200"><div class="insta-img ii-4"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="250"><div class="insta-img ii-5"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+      <div class="insta-item" data-aos="zoom-in" data-aos-delay="300"><div class="insta-img ii-6"></div><div class="insta-ov"><i class="fab fa-instagram"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-section section-pad bg-offwhite">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Got Questions?</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
+      <div class="faq-item">
+        <button class="faq-q"><span>How long does delivery take?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>We deliver within 2–5 working days across Pakistan. Orders placed before 2 PM are dispatched the same day. You'll receive a tracking number via SMS once dispatched.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What is your return policy?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>We offer exchange only. We do not accept returns for refund unless the product is defective or incorrect. Please contact us within 24 hours of delivery for any issues.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How does the exchange work?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>Exchange your shoes within 7 days of delivery. The item must be unworn, in original packaging. Contact us via WhatsApp at +92 300 1234567 to initiate an exchange.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How do I find my correct size?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>We follow standard Pakistani sizing. Measure your foot length in centimeters and match it to our size chart on every product page. When in doubt, size up.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What payment methods do you accept?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>We accept Cash on Delivery (COD), Easypaisa, JazzCash, Bank Transfer, and online payments via Visa and Mastercard. All transactions are 100% secure.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Is Cash on Delivery available?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>Yes! Cash on Delivery is available nationwide across all cities of Pakistan. Pay when you receive — no upfront payment required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you offer any warranty?</span><i class="fas fa-plus faq-icon"></i></button>
+        <div class="faq-a"><p>All KIT4 shoes come with a quality assurance guarantee. If you receive a defective product, we will replace it free of charge within 7 days of delivery.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <div class="nl-shapes">
+      <div class="nl-shape nl-shape-1"></div>
+      <div class="nl-shape nl-shape-2"></div>
+    </div>
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="nl-content" data-aos="zoom-in">
+        <span class="section-tag nl-tag">Exclusive Members</span>
+        <h2>Join the KIT4 Luxury Club</h2>
+        <p>Subscribe for early access to new collections, exclusive deals, and luxury style tips.</p>
+        <form class="nl-form" onsubmit="return handleNewsletter(event)">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-gold ripple">Subscribe <i class="fas fa-arrow-right"></i></button>
+        </form>
+        <span class="nl-note"><i class="fas fa-lock"></i> No spam. Unsubscribe anytime.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section section-pad" id="contact">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-desc">We'd love to hear from you</p>
+    </div>
+    <div class="contact-grid">
+
+      <!-- Info -->
+      <div class="contact-info-side" data-aos="fade-right">
+        <div class="ci-card">
+          <h3>Let's Connect</h3>
+          <p>Have a question about sizing, an order, or just want to say hello? Our team is here to help.</p>
+          <div class="ci-items">
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-phone"></i></div><div><strong>Phone</strong><span>+92 300 1234567</span></div></div>
+            <div class="ci-item"><div class="ci-icon ci-wa"><i class="fab fa-whatsapp"></i></div><div><strong>WhatsApp</strong><span>+92 300 1234567</span></div></div>
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-envelope"></i></div><div><strong>Email</strong><span>support@kit4.pk</span></div></div>
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div><div><strong>Address</strong><span>Lahore, Pakistan</span></div></div>
+          </div>
+          <div class="ci-social">
+            <a href="#" class="ci-soc" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="ci-soc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="ci-soc" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="ci-soc ci-soc-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="map-box">
+          <i class="fas fa-map-marker-alt map-pin"></i>
+          <span>KIT4 — Lahore, Pakistan</span>
+        </div>
+      </div>
+
+      <!-- Premium Form -->
+      <div class="contact-form-side" data-aos="fade-left">
+        <form class="premium-form" id="contactForm" onsubmit="return handleContactForm(event)" novalidate>
+          <div class="pf-header">
+            <h3>Send a Message</h3>
+            <p>We reply within 24 hours</p>
+          </div>
+
+          <div class="pf-row">
+            <div class="pf-group">
+              <input type="text" id="pf-name" name="name" required placeholder=" " autocomplete="name" />
+              <label for="pf-name"><i class="fas fa-user"></i> Full Name</label>
+              <span class="pf-line"></span>
+            </div>
+            <div class="pf-group">
+              <input type="email" id="pf-email" name="email" required placeholder=" " autocomplete="email" />
+              <label for="pf-email"><i class="fas fa-envelope"></i> Email Address</label>
+              <span class="pf-line"></span>
+            </div>
+          </div>
+
+          <div class="pf-row">
+            <div class="pf-group">
+              <input type="tel" id="pf-phone" name="phone" placeholder=" " autocomplete="tel" />
+              <label for="pf-phone"><i class="fas fa-phone"></i> Phone Number</label>
+              <span class="pf-line"></span>
+            </div>
+            <div class="pf-group pf-select-group">
+              <select id="pf-subject" name="subject" required>
+                <option value="" disabled selected></option>
+                <option>Order Enquiry</option>
+                <option>Exchange / Return</option>
+                <option>Size Guide</option>
+                <option>Payment Issue</option>
+                <option>Wholesale Enquiry</option>
+                <option>Other</option>
+              </select>
+              <label for="pf-subject" class="select-lbl"><i class="fas fa-tag"></i> Subject</label>
+              <span class="pf-line"></span>
+              <i class="fas fa-chevron-down select-arrow"></i>
+            </div>
+          </div>
+
+          <div class="pf-group pf-full">
+            <textarea id="pf-msg" name="message" rows="5" required placeholder=" "></textarea>
+            <label for="pf-msg"><i class="fas fa-comment-dots"></i> Your Message</label>
+            <span class="pf-line"></span>
+          </div>
+
+          <button type="submit" class="pf-submit btn btn-gold ripple">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+
+          <div class="pf-success" id="pfSuccess">
+            <i class="fas fa-check-circle"></i> Thank you! We'll be in touch soon.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="fl-main">KIT<span class="fl-4">4</span></span>
+            <span class="fl-sub">SHOES</span>
+          </div>
+          <p>Luxury women's footwear crafted with elegance and passion. Walk in confidence with KIT4.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+          <div class="footer-payment">
+            <span>We Accept:</span>
+            <div class="pay-icons">
+              <span class="pay-tag">COD</span>
+              <span class="pay-tag">Easypaisa</span>
+              <span class="pay-tag">JazzCash</span>
+              <span class="pay-tag">Visa</span>
+              <span class="pay-tag">Mastercard</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#best-sellers">Best Sellers</a></li>
+            <li><a href="#">Heels</a></li>
+            <li><a href="#">Sandals</a></li>
+            <li><a href="#">Khussa</a></li>
+            <li><a href="#">Bridal Shoes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Exchange Policy</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-phone"></i><span>+92 300 1234567</span></li>
+            <li><i class="fab fa-whatsapp"></i><span>+92 300 1234567</span></li>
+            <li><i class="fas fa-envelope"></i><span>support@kit4.pk</span></li>
+            <li><i class="fas fa-map-marker-alt"></i><span>Lahore, Pakistan</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 KIT4 Shoes. All Rights Reserved. Designed with <i class="fas fa-heart"></i> in Lahore, Pakistan.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/counter.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
