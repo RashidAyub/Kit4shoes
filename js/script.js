@@ -83,6 +83,8 @@ function initNavbar() {
       // Show overlay
       const overlay = document.querySelector('.nav-overlay');
       if (overlay) overlay.classList.toggle('show', isOpen);
+      // Prevent body scroll when menu is open
+      document.body.style.overflow = isOpen ? 'hidden' : '';
     });
   }
 
@@ -93,6 +95,7 @@ function initNavbar() {
       hamburger && hamburger.classList.remove('active');
       const overlay = document.querySelector('.nav-overlay');
       if (overlay) overlay.classList.remove('show');
+      document.body.style.overflow = '';
     });
   });
 
@@ -127,7 +130,35 @@ function initNavOverlay() {
     if (navLinks) navLinks.classList.remove('open');
     if (hamburger) hamburger.classList.remove('active');
     overlay.classList.remove('show');
+    document.body.style.overflow = '';
   });
+
+  // Inject close button inside nav drawer
+  const navLinks = document.getElementById('navLinks');
+  if (navLinks) {
+    const closeBtn = document.createElement('button');
+    closeBtn.setAttribute('aria-label', 'Close menu');
+    closeBtn.innerHTML = '&times;';
+    closeBtn.style.cssText = `
+      position: absolute; top: 20px; right: 20px;
+      width: 36px; height: 36px; border-radius: 50%;
+      background: #f5f5f5; border: none; font-size: 1.4rem;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; color: #222; line-height: 1;
+      transition: background 0.2s;
+    `;
+    closeBtn.addEventListener('mouseenter', () => closeBtn.style.background = '#D4AF37');
+    closeBtn.addEventListener('mouseleave', () => closeBtn.style.background = '#f5f5f5');
+    closeBtn.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      const hamburger = document.getElementById('hamburger');
+      if (hamburger) hamburger.classList.remove('active');
+      overlay.classList.remove('show');
+      document.body.style.overflow = '';
+    });
+    navLinks.style.position = 'fixed';
+    navLinks.appendChild(closeBtn);
+  }
 }
 
 /* ---- SEARCH ---- */
