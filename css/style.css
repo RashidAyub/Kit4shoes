@@ -27,7 +27,11 @@
   --nav-h: 80px;
 }
 
-html { scroll-behavior: smooth; overflow-x: hidden; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
+}
 
 body {
   font-family: var(--font-body);
@@ -35,6 +39,14 @@ body {
   color: var(--dark);
   line-height: 1.7;
   overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Hard stop on every element — kills all overflow sources */
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
 }
 
 img { max-width: 100%; height: auto; display: block; }
@@ -126,10 +138,12 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .announcement-bar {
   background: var(--black); color: var(--white); overflow: hidden;
   padding: 10px 0; font-size: 0.78rem; letter-spacing: 0.5px;
+  width: 100%; max-width: 100%;
 }
 .announcement-track {
   display: flex; gap: 60px; width: max-content;
   animation: scrollAnnounce 28s linear infinite;
+  will-change: transform;
 }
 .announcement-track span { white-space: nowrap; display: flex; align-items: center; gap: 8px; }
 .announcement-track span i { color: var(--gold); }
@@ -214,7 +228,7 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
   position: absolute; inset: 0;
   background: linear-gradient(135deg, rgba(0,0,0,0.82) 0%, rgba(10,8,4,0.75) 50%, rgba(0,0,0,0.70) 100%);
 }
-.hero-shapes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.hero-shapes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; width: 100%; }
 .h-shape {
   position: absolute; border-radius: 50%;
   background: rgba(212,175,55,0.04); border: 1px solid rgba(212,175,55,0.08);
@@ -470,13 +484,14 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 
 /* ---- TESTIMONIALS ---- */
 .testimonials { }
-.testi-wrapper { position: relative; overflow: hidden; }
+.testi-wrapper { position: relative; overflow: hidden; width: 100%; }
 .testi-track {
-  display: grid; grid-template-columns: repeat(5, 100%);
-  gap: 24px; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  display: grid;
+  grid-template-columns: repeat(5, calc(33.333% - 16px));
+  gap: 24px;
+  transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  width: max-content;
 }
-/* Three visible at a time */
-.testi-track { grid-template-columns: repeat(5, calc(33.333% - 16px)); gap: 24px; }
 .testi-card {
   background: var(--white); border-radius: var(--radius-lg); padding: 36px 30px;
   border: 1px solid var(--border); position: relative; overflow: hidden;
