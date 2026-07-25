@@ -206,13 +206,12 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .hero {
   min-height: 100vh; position: relative; display: flex;
   align-items: center; justify-content: center;
-  background: linear-gradient(135deg, #0a0a0a 0%, #1a1208 40%, #0f0d08 100%);
+  background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=1920&q=80') center/cover no-repeat;
   overflow: hidden;
 }
 .hero-bg-overlay {
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 60% 50%, rgba(212,175,55,0.08) 0%, transparent 60%),
-              radial-gradient(ellipse at 20% 80%, rgba(212,175,55,0.05) 0%, transparent 40%);
+  background: linear-gradient(135deg, rgba(0,0,0,0.82) 0%, rgba(10,8,4,0.75) 50%, rgba(0,0,0,0.70) 100%);
 }
 .hero-shapes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .h-shape {
@@ -282,15 +281,15 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .cat-card h3 { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; margin: 14px 0 4px; color: var(--black); }
 .cat-card span { font-size: 0.78rem; color: var(--gray); display: block; margin-bottom: 14px; }
 
-/* Category background gradients (placeholder for no images) */
-.cat-heels { background: linear-gradient(135deg, #1a0a0a, #3d1515); }
-.cat-sandals { background: linear-gradient(135deg, #0a1a0a, #153d15); }
-.cat-sneakers { background: linear-gradient(135deg, #0a0a1a, #15153d); }
-.cat-flats { background: linear-gradient(135deg, #1a1a0a, #3d3d15); }
-.cat-boots { background: linear-gradient(135deg, #1a0a1a, #3d153d); }
-.cat-khussa { background: linear-gradient(135deg, #0d0a08, #3d2a10); }
-.cat-bridal { background: linear-gradient(135deg, #1a0d0d, #4d1a1a); }
-.cat-party { background: linear-gradient(135deg, #080a1a, #10154d); }
+/* Category real images from Unsplash */
+.cat-heels   { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=600&q=80') center/cover no-repeat; }
+.cat-sandals { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&q=80') center/cover no-repeat; }
+.cat-sneakers{ background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80') center/cover no-repeat; }
+.cat-flats   { background: url('https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80') center/cover no-repeat; }
+.cat-boots   { background: url('https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&q=80') center/cover no-repeat; }
+.cat-khussa  { background: url('https://images.unsplash.com/photo-1506152983158-b4a74a01c721?w=600&q=80') center/cover no-repeat; }
+.cat-bridal  { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80') center/cover no-repeat; }
+.cat-party   { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80') center/cover no-repeat; }
 
 /* Gold shimmer pattern on category cards */
 .cat-img::after {
@@ -316,21 +315,18 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 }
 .product-card:hover .prod-img { transform: scale(1.06); }
 
-/* Product placeholder backgrounds */
-.p-img-1 { background: linear-gradient(160deg, #1a0505 0%, #4a1010 50%, #2a0808 100%); }
-.p-img-2 { background: linear-gradient(160deg, #050a1a 0%, #102040 50%, #080a20 100%); }
-.p-img-3 { background: linear-gradient(160deg, #0a0a05 0%, #2a2a10 50%, #151508 100%); }
-.p-img-4 { background: linear-gradient(160deg, #1a0808 0%, #5a1a1a 50%, #3a0505 100%); }
-.p-img-5 { background: linear-gradient(160deg, #050505 0%, #252525 50%, #101010 100%); }
-.p-img-6 { background: linear-gradient(160deg, #080408 0%, #201020 50%, #100810 100%); }
-.p-img-7 { background: linear-gradient(160deg, #0a0508 0%, #2a1020 50%, #150810 100%); }
-.p-img-8 { background: linear-gradient(160deg, #0a0805 0%, #3a2810 50%, #201408 100%); }
+/* Product real images — Unsplash shoe photography */
+.p-img-1 { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=600&q=80') center/cover no-repeat; }
+.p-img-2 { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&q=80') center/cover no-repeat; }
+.p-img-3 { background: url('https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80') center/cover no-repeat; }
+.p-img-4 { background: url('https://images.unsplash.com/photo-1506152983158-b4a74a01c721?w=600&q=80') center/cover no-repeat; }
+.p-img-5 { background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80') center/cover no-repeat; }
+.p-img-6 { background: url('https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&q=80') center/cover no-repeat; }
+.p-img-7 { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80') center/cover no-repeat; }
+.p-img-8 { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80') center/cover no-repeat; }
 
-/* Shoe silhouette overlay on product images */
-.prod-img::after {
-  content: '';position: absolute; inset: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M30 130 Q40 80 90 70 Q130 62 160 80 Q185 95 190 115 Q193 125 185 130 Q170 140 140 140 L45 140 Q28 140 30 130Z' fill='none' stroke='rgba(212,175,55,0.15)' stroke-width='2'/%3E%3C/svg%3E") center/60% no-repeat;
-}
+/* Remove shoe SVG overlay since we now have real images */
+.prod-img::after { display: none; }
 
 .prod-badges { position: absolute; top: 12px; left: 12px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
 .badge { font-size: 0.65rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px; text-transform: uppercase; }
@@ -371,14 +367,15 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .brand-story { background: var(--white); }
 .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
 .story-img-box { position: relative; padding-bottom: 40px; padding-right: 40px; }
+/* Brand Story — real shoe craftsmanship image */
 .story-img-bg {
   width: 100%; aspect-ratio: 4/5; border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, #0f0a05, #3a2010, #1a0d08);
+  background: url('https://images.unsplash.com/photo-1464207687429-7505649dae38?w=800&q=80') center/cover no-repeat;
   position: relative; overflow: hidden;
 }
 .story-img-bg::before {
   content: ''; position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 30% 70%, rgba(212,175,55,0.15) 0%, transparent 60%);
+  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.4) 100%);
 }
 .story-img-bg::after {
   content: ''; position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);
@@ -446,9 +443,10 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .coll-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--white); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.5px; transition: var(--transition); }
 .coll-btn:hover { color: var(--gold); gap: 12px; }
 
-.coll-everyday { background: linear-gradient(135deg, #0a0805, #2a1a08, #1a0d05); }
-.coll-premium { background: linear-gradient(135deg, #050508, #0f0f1e, #08080f); }
-.coll-bridal { background: linear-gradient(135deg, #0f0808, #301010, #1a0808); }
+/* Collections — real lifestyle fashion images */
+.coll-everyday { background: url('https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80') center/cover no-repeat; }
+.coll-premium  { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=800&q=80') center/cover no-repeat; }
+.coll-bridal   { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80') center/cover no-repeat; }
 
 /* ---- TESTIMONIALS ---- */
 .testimonials { }
@@ -475,7 +473,7 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .testi-card p { font-size: 0.9rem; color: var(--gray); line-height: 1.8; margin-bottom: 20px; font-style: italic; }
 .testi-stars { font-size: 1rem; color: var(--gold); margin-bottom: 16px; letter-spacing: 2px; }
 .testi-author { display: flex; align-items: center; gap: 12px; }
-.testi-av { width: 44px; height: 44px; border-radius: 50%; background: var(--black); color: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700; flex-shrink: 0; }
+.testi-av { width: 44px; height: 44px; border-radius: 50%; background: var(--black); color: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700; flex-shrink: 0; object-fit: cover; }
 .testi-author strong { display: block; font-size: 0.9rem; font-weight: 600; color: var(--black); }
 .testi-author span { font-size: 0.75rem; color: var(--gray); }
 
@@ -499,12 +497,13 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 }
 .insta-item:hover .insta-ov { opacity: 1; }
 .insta-ov i { font-size: 1.8rem; color: var(--white); }
-.ii-1 { background: linear-gradient(135deg, #1a0a05, #4a1a10); }
-.ii-2 { background: linear-gradient(135deg, #050a1a, #102040); }
-.ii-3 { background: linear-gradient(135deg, #0a0a05, #2a2a10); }
-.ii-4 { background: linear-gradient(135deg, #1a0505, #3a0f0f); }
-.ii-5 { background: linear-gradient(135deg, #080a1a, #10154a); }
-.ii-6 { background: linear-gradient(135deg, #0a0805, #3a2010); }
+/* Instagram Gallery — real lifestyle shoe photos */
+.ii-1 { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&q=80') center/cover no-repeat; }
+.ii-2 { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=500&q=80') center/cover no-repeat; }
+.ii-3 { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=500&q=80') center/cover no-repeat; }
+.ii-4 { background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80') center/cover no-repeat; }
+.ii-5 { background: url('https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=500&q=80') center/cover no-repeat; }
+.ii-6 { background: url('https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=500&q=80') center/cover no-repeat; }
 
 /* ---- FAQ ---- */
 .faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
