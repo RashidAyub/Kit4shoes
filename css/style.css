@@ -221,7 +221,7 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .hero {
   min-height: 100vh; position: relative; display: flex;
   align-items: center; justify-content: center;
-  background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=1920&q=80') center/cover no-repeat;
+  background: url('https://images.pexels.com/photos/1032110/pexels-photo-1032110.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1280&fit=crop') center/cover no-repeat;
   overflow: hidden;
 }
 .hero-bg-overlay {
@@ -296,29 +296,25 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .cat-card h3 { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; margin: 14px 0 4px; color: var(--black); }
 .cat-card span { font-size: 0.78rem; color: var(--gray); display: block; margin-bottom: 14px; }
 
-/* Category real images — women's footwear only */
-/* Heels: elegant women's stilettos on white background */
-.cat-heels    { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=600&q=80') center/cover no-repeat; }
+/* Category real images — women's footwear only — Pexels CDN (no auth required) */
+/* Heels: women's elegant high heels */
+.cat-heels    { background: url('https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 /* Sandals: women's luxury strappy sandals */
-.cat-sandals  { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&q=80') center/cover no-repeat; }
+.cat-sandals  { background: url('https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 /* Sneakers: women's white fashion sneakers */
-.cat-sneakers { background: url('https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80') center/cover no-repeat; }
+.cat-sneakers { background: url('https://images.pexels.com/photos/1562424/pexels-photo-1562424.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 /* Flats: women's elegant pointed toe flats */
-.cat-flats    { background: url('https://images.unsplash.com/photo-1631984564919-1f6a8c0e5b52?w=600&q=80') center/cover no-repeat; }
+.cat-flats    { background: url('https://images.pexels.com/photos/3782789/pexels-photo-3782789.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 /* Boots: women's fashion ankle boots */
-.cat-boots    { background: url('https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=600&q=80') center/cover no-repeat; }
-/* Khussa: traditional embroidered Pakistani khussa / ethnic footwear */
-.cat-khussa   { background: url('https://images.unsplash.com/photo-1558171813-1c52f730dc56?w=600&q=80') center/cover no-repeat; }
-/* Bridal: luxury women's bridal embroidered heels */
-.cat-bridal   { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80') center/cover no-repeat; }
+.cat-boots    { background: url('https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
+/* Khussa: traditional ethnic embroidered footwear */
+.cat-khussa   { background: url('https://images.pexels.com/photos/3965557/pexels-photo-3965557.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
+/* Bridal: luxury women's bridal shoes */
+.cat-bridal   { background: url('https://images.pexels.com/photos/1729931/pexels-photo-1729931.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 /* Party Wear: glamorous women's party heels */
-.cat-party    { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80') center/cover no-repeat; }
+.cat-party    { background: url('https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop') center/cover no-repeat; }
 
-/* Gold shimmer pattern on category cards */
-.cat-img::after {
-  content: ''; position: absolute; inset: 0;
-  background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(212,175,55,0.03) 20px, rgba(212,175,55,0.03) 21px);
-}
+/* Gold shimmer removed — real images load cleanly */
 .cat-img-wrap { position: relative; }
 
 /* ---- PRODUCT CARDS ---- */
@@ -338,25 +334,25 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 }
 .product-card:hover .prod-img { transform: scale(1.06); }
 
-/* Product real images — women's footwear only, no men's shoes */
-/* p-img-1: Luxury Heels — women's elegant stiletto heels */
-.p-img-1 { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=600&q=80') center/cover no-repeat; }
-/* p-img-2: Premium Sandals — women's strappy luxury sandals */
-.p-img-2 { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&q=80') center/cover no-repeat; }
-/* p-img-3: Classic Flats — women's pointed toe flats */
-.p-img-3 { background: url('https://images.unsplash.com/photo-1631984564919-1f6a8c0e5b52?w=600&q=80') center/cover no-repeat; }
-/* p-img-4: Bridal Khussa — women's embroidered ethnic khussa */
-.p-img-4 { background: url('https://images.unsplash.com/photo-1558171813-1c52f730dc56?w=600&q=80') center/cover no-repeat; }
-/* p-img-5: Fashion Sneakers — women's white fashion sneakers */
-.p-img-5 { background: url('https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80') center/cover no-repeat; }
-/* p-img-6: Leather Boots — women's ankle/fashion boots */
-.p-img-6 { background: url('https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=600&q=80') center/cover no-repeat; }
-/* p-img-7: Party Heels — women's glamorous party heels */
-.p-img-7 { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80') center/cover no-repeat; }
-/* p-img-8: Traditional Khussa — Pakistani women's embroidered khussa */
-.p-img-8 { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80') center/cover no-repeat; }
+/* Product images — Pexels CDN — all women's footwear, all unique, no duplicates */
+/* p-img-1: Luxury Heels */
+.p-img-1 { background: url('https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-2: Premium Sandals */
+.p-img-2 { background: url('https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-3: Classic Flats */
+.p-img-3 { background: url('https://images.pexels.com/photos/3782789/pexels-photo-3782789.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-4: Bridal Khussa */
+.p-img-4 { background: url('https://images.pexels.com/photos/1729931/pexels-photo-1729931.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-5: Fashion Sneakers */
+.p-img-5 { background: url('https://images.pexels.com/photos/1562424/pexels-photo-1562424.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-6: Women's Boots */
+.p-img-6 { background: url('https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-7: Party Heels */
+.p-img-7 { background: url('https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
+/* p-img-8: Traditional Khussa */
+.p-img-8 { background: url('https://images.pexels.com/photos/3965557/pexels-photo-3965557.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop') center/cover no-repeat; }
 
-/* Remove shoe SVG overlay since we now have real images */
+/* Remove any overlay on product images */
 .prod-img::after { display: none; }
 
 .prod-badges { position: absolute; top: 12px; left: 12px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
@@ -398,10 +394,10 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .brand-story { background: var(--white); }
 .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
 .story-img-box { position: relative; padding-bottom: 40px; padding-right: 40px; }
-/* Brand Story — women's shoe craftsmanship / luxury packaging */
+/* Brand Story — women's shoe craftsmanship — Pexels */
 .story-img-bg {
   width: 100%; aspect-ratio: 4/5; border-radius: var(--radius-lg);
-  background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=800&q=80') center/cover no-repeat;
+  background: url('https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop') center/cover no-repeat;
   position: relative; overflow: hidden;
 }
 .story-img-bg::before {
@@ -474,13 +470,13 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 .coll-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--white); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.5px; transition: var(--transition); }
 .coll-btn:hover { color: var(--gold); gap: 12px; }
 
-/* Collections — real women's lifestyle fashion images */
-/* Everyday: women's flats / casual shoes lifestyle */
-.coll-everyday { background: url('https://images.unsplash.com/photo-1631984564919-1f6a8c0e5b52?w=800&q=80') center/cover no-repeat; }
+/* Collections — Pexels CDN — all unique women's fashion images */
+/* Everyday: women's casual flats / lifestyle */
+.coll-everyday { background: url('https://images.pexels.com/photos/3782789/pexels-photo-3782789.jpeg?auto=compress&cs=tinysrgb&w=800&h=1100&fit=crop') center/cover no-repeat; }
 /* Premium: women's elegant heels close-up */
-.coll-premium  { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=800&q=80') center/cover no-repeat; }
-/* Bridal: women's luxury bridal/embroidered shoes */
-.coll-bridal   { background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80') center/cover no-repeat; }
+.coll-premium  { background: url('https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800&h=1200&fit=crop') center/cover no-repeat; }
+/* Bridal: luxury women's bridal shoes */
+.coll-bridal   { background: url('https://images.pexels.com/photos/1729931/pexels-photo-1729931.jpeg?auto=compress&cs=tinysrgb&w=800&h=1100&fit=crop') center/cover no-repeat; }
 
 /* ---- TESTIMONIALS ---- */
 .testimonials { }
@@ -532,13 +528,13 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
 }
 .insta-item:hover .insta-ov { opacity: 1; }
 .insta-ov i { font-size: 1.8rem; color: var(--white); }
-/* Instagram Gallery — women's shoe lifestyle photos only */
-.ii-1 { background: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&q=80') center/cover no-repeat; }
-.ii-2 { background: url('https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=500&q=80') center/cover no-repeat; }
-.ii-3 { background: url('https://images.unsplash.com/photo-1603487742131-4160ec999306?w=500&q=80') center/cover no-repeat; }
-.ii-4 { background: url('https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&q=80') center/cover no-repeat; }
-.ii-5 { background: url('https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=500&q=80') center/cover no-repeat; }
-.ii-6 { background: url('https://images.unsplash.com/photo-1631984564919-1f6a8c0e5b52?w=500&q=80') center/cover no-repeat; }
+/* Instagram Gallery — Pexels CDN — women's shoe lifestyle, all unique */
+.ii-1 { background: url('https://images.pexels.com/photos/1032110/pexels-photo-1032110.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
+.ii-2 { background: url('https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
+.ii-3 { background: url('https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
+.ii-4 { background: url('https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
+.ii-5 { background: url('https://images.pexels.com/photos/1562424/pexels-photo-1562424.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
+.ii-6 { background: url('https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop') center/cover no-repeat; }
 
 /* ---- FAQ ---- */
 .faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
